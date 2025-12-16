@@ -1,5 +1,10 @@
-import { render } from 'preact'
-import './index.css'
-import { App } from './app.jsx'
+import { StrictMode } from 'react'
+  import { createRoot } from 'react-dom/client'
+  import '../styles/index.css'
+  import App from './app.jsx'
 
-render(<App />, document.getElementById('app'))
+  createRoot(document.getElementById('app')).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  )
